@@ -1,9 +1,8 @@
 # Job–Candidate Matching Engine 
 
 An end-to-end NLP pipeline that, given a job description (JD), ranks candidate CVs, explains each ranking
-with a score breakdown, and flags negative candidate feedback. It uses only the methods from the module:
+with a score breakdown, and flags negative candidate feedback. It uses :
 TF-IDF, self-trained word2vec, string similarity, a from-scratch linear SVM and a feed-forward neural network.
-No pre-trained transformer or LLM embeddings are used anywhere.
 
 | Component | Where |
 |---|---|
@@ -16,17 +15,7 @@ No pre-trained transformer or LLM embeddings are used anywhere.
 | C7 Sentiment of candidate feedback (SVM and NN, TF-IDF and word2vec) | `src/sentiment.py`, `data/feedback/` |
 | C8 Demo: ranked shortlist with score breakdown and a "why" line per candidate; negative-feedback flagging | `rank.py`, `flag_feedback.py`, `demo.ipynb` |
 
-## 1. Setup (clean machine)
-
-```bash
-python -m venv .venv
-source .venv/bin/activate            # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-```
-
-Tested with Python 3.13 on Linux (CPU only, no GPU needed). Besides the libraries permitted by the
-brief, the only addition is `pypdf`, used purely to read text out of the CV PDF files (no NLP). NLTK data (WordNet, stopwords) downloads
-automatically on first run.
+Tested with Python 3.13 .
 
 ### Data
 
@@ -44,6 +33,14 @@ automatically on first run.
 4. **Candidate feedback**: `data/feedback/feedback.csv`, 336 short AI-generated feedback texts and
    recruiter notes (181 positive, 155 negative), written to include negation, contrast ("nice people
    but…") and sarcasm. No real people or data.
+
+## 1. Setup (clean machine)
+
+```bash
+python -m venv .venv
+source .venv/bin/activate            # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+```
 
 ## 2. Run everything
 
