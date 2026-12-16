@@ -15,7 +15,11 @@ TF-IDF, self-trained word2vec, string similarity, a from-scratch linear SVM and 
 | C7 Sentiment of candidate feedback (SVM and NN, TF-IDF and word2vec) | `src/sentiment.py`, `data/feedback/` |
 | C8 Demo: ranked shortlist with score breakdown and a "why" line per candidate; negative-feedback flagging | `rank.py`, `flag_feedback.py`, `demo.ipynb` |
 
+
+
 Tested with Python 3.13 .
+
+
 
 ### Data
 
