@@ -1,0 +1,13 @@
+# Tested with Python 3.13 (3.11+ should work). Install with:
+#   pip install -r requirements.txt
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+scikit-learn==1.10.0
+gensim==4.4.0
+nltk==3.10.4
+pypdf==7.4.0
+torch==2.15.0
+matplotlib==3.11.2
+jupyter==1.1.1
+ipykernel==7.4.0

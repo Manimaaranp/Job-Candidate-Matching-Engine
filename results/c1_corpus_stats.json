@@ -1,0 +1,186 @@
+{
+  "n_cvs_raw": 2484,
+  "n_cvs_clean": 2481,
+  "n_categories": 24,
+  "n_jds": 8,
+  "tokens_per_cv": {
+    "mean": 554.5308343409915,
+    "median": 517.0,
+    "min": 57,
+    "max": 3511
+  },
+  "total_tokens": 1375791,
+  "vocab_size_all": 38241,
+  "vocab_size_train": 30782,
+  "vocab_size_train_min3": 12090,
+  "section_coverage": {
+    "summary": 0.8915759774284563,
+    "skills": 0.9842805320435308,
+    "experience": 0.9943571140669085,
+    "education": 0.9879081015719468
+  },
+  "split_sizes": {
+    "train": 1736,
+    "test": 373,
+    "val": 372
+  },
+  "pairs_per_split": {
+    "train": 13888,
+    "test": 2984,
+    "val": 2976
+  },
+  "positive_rate_per_split": {
+    "test": 0.0466,
+    "train": 0.0462,
+    "val": 0.0457
+  },
+  "positives_per_jd_test": {
+    "financial_analyst": 18,
+    "hr_generalist": 16,
+    "it_support_engineer": 18,
+    "mechanical_engineer": 18,
+    "registered_nurse": 18,
+    "sales_associate": 18,
+    "secondary_teacher": 15,
+    "sous_chef": 18
+  },
+  "category_counts": {
+    "INFORMATION-TECHNOLOGY": 120,
+    "BUSINESS-DEVELOPMENT": 119,
+    "ACCOUNTANT": 118,
+    "ADVOCATE": 118,
+    "CHEF": 118,
+    "ENGINEERING": 118,
+    "FINANCE": 117,
+    "FITNESS": 117,
+    "AVIATION": 116,
+    "SALES": 116,
+    "BANKING": 115,
+    "CONSULTANT": 115,
+    "HEALTHCARE": 115,
+    "CONSTRUCTION": 112,
+    "PUBLIC-RELATIONS": 111,
+    "HR": 110,
+    "DESIGNER": 107,
+    "ARTS": 103,
+    "TEACHER": 102,
+    "APPAREL": 97,
+    "DIGITAL-MEDIA": 96,
+    "AGRICULTURE": 63,
+    "AUTOMOBILE": 36,
+    "BPO": 22
+  },
+  "jd_tokens": {
+    "it_support_engineer": 230,
+    "mechanical_engineer": 209,
+    "financial_analyst": 201,
+    "hr_generalist": 208,
+    "sales_associate": 226,
+    "registered_nurse": 221,
+    "secondary_teacher": 202,
+    "sous_chef": 228
+  },
+  "top_tokens": [
+    [
+      "management",
+      12124
+    ],
+    [
+      "customer",
+      11171
+    ],
+    [
+      "service",
+      8878
+    ],
+    [
+      "sale",
+      8472
+    ],
+    [
+      "skill",
+      8156
+    ],
+    [
+      "business",
+      7993
+    ],
+    [
+      "project",
+      7926
+    ],
+    [
+      "system",
+      7195
+    ],
+    [
+      "work",
+      7022
+    ],
+    [
+      "team",
+      7004
+    ],
+    [
+      "manage",
+      6599
+    ],
+    [
+      "client",
+      6422
+    ],
+    [
+      "new",
+      6361
+    ],
+    [
+      "experience",
+      6347
+    ],
+    [
+      "include",
+      6128
+    ],
+    [
+      "maintain",
+      5910
+    ],
+    [
+      "process",
+      5840
+    ],
+    [
+      "development",
+      5804
+    ],
+    [
+      "training",
+      5725
+    ],
+    [
+      "provide",
+      5633
+    ],
+    [
+      "manager",
+      5538
+    ],
+    [
+      "program",
+      5016
+    ],
+    [
+      "develop",
+      4927
+    ],
+    [
+      "product",
+      4830
+    ],
+    [
+      "support",
+      4711
+    ]
+  ],
+  "seed": 42
+}

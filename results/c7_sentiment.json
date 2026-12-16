@@ -1,0 +1,254 @@
+{
+  "n": 336,
+  "class_balance": {
+    "positive": 181,
+    "negative": 155
+  },
+  "split_sizes": {
+    "train": 235,
+    "val": 50,
+    "test": 51
+  },
+  "runs": {
+    "svm_tfidf_neg": {
+      "hparams": {
+        "lr": 0.1,
+        "lam": 0.1
+      },
+      "val_macro_f1": 0.6753,
+      "test": {
+        "accuracy": 0.7843,
+        "precision_0": 0.8095,
+        "recall_0": 0.7083,
+        "f1_0": 0.7556,
+        "precision_1": 0.7667,
+        "recall_1": 0.8519,
+        "f1_1": 0.807,
+        "macro_f1": 0.7813
+      },
+      "confusion_matrix[[TN,FP],[FN,TP]]": [
+        [
+          17,
+          7
+        ],
+        [
+          4,
+          23
+        ]
+      ],
+      "errors": [
+        "The process felt biased against older candidates.",
+        "The recruiter disappeared halfway through the process.",
+        "The interview room was noisy and uncomfortable.",
+        "Awful scheduling system, it double booked my slot.",
+        "Recruiter note: candidate described the experience as stressful.",
+        "Recruiter note: candidate said communication was excellent.",
+        "I couldn't have asked for a better experience.",
+        "Recruiter note: candidate said the process was the best she had experienced."
+      ]
+    },
+    "nn_tfidf_neg": {
+      "hparams": {
+        "hidden": 16
+      },
+      "val_macro_f1": 0.6394,
+      "test": {
+        "accuracy": 0.6667,
+        "precision_0": 0.6522,
+        "recall_0": 0.625,
+        "f1_0": 0.6383,
+        "precision_1": 0.6786,
+        "recall_1": 0.7037,
+        "f1_1": 0.6909,
+        "macro_f1": 0.6646
+      },
+      "confusion_matrix[[TN,FP],[FN,TP]]": [
+        [
+          15,
+          9
+        ],
+        [
+          8,
+          19
+        ]
+      ],
+      "errors": [
+        "The process felt biased against older candidates.",
+        "Not satisfied with how my complaint was handled.",
+        "Pleasant receptionist and a comfortable waiting area.",
+        "The interview room was noisy and uncomfortable.",
+        "Awful scheduling system, it double booked my slot.",
+        "They respected my notice period without any pressure.",
+        "I liked that they called me personally to give the news.",
+        "Recruiter note: candidate gave five stars for the experience."
+      ]
+    },
+    "svm_w2v_cv_corpus": {
+      "hparams": {
+        "lr": 0.001,
+        "lam": 0.0001
+      },
+      "val_macro_f1": 0.7391,
+      "test": {
+        "accuracy": 0.7255,
+        "precision_0": 0.7273,
+        "recall_0": 0.6667,
+        "f1_0": 0.6957,
+        "precision_1": 0.7241,
+        "recall_1": 0.7778,
+        "f1_1": 0.75,
+        "macro_f1": 0.7228
+      },
+      "confusion_matrix[[TN,FP],[FN,TP]]": [
+        [
+          16,
+          8
+        ],
+        [
+          6,
+          21
+        ]
+      ],
+      "errors": [
+        "The process felt biased against older candidates.",
+        "Disappointed by the lack of respect for my time.",
+        "The video interview kept freezing and nobody helped.",
+        "They respected my notice period without any pressure.",
+        "Recruiter note: candidate described the experience as stressful.",
+        "Recruiter note: candidate gave five stars for the experience.",
+        "I couldn't have asked for a better experience.",
+        "Recruiter note: candidate thanked us for the quick decision."
+      ]
+    },
+    "nn_w2v_cv_corpus": {
+      "hparams": {
+        "hidden": 64
+      },
+      "val_macro_f1": 0.7391,
+      "test": {
+        "accuracy": 0.7647,
+        "precision_0": 0.8,
+        "recall_0": 0.6667,
+        "f1_0": 0.7273,
+        "precision_1": 0.7419,
+        "recall_1": 0.8519,
+        "f1_1": 0.7931,
+        "macro_f1": 0.7602
+      },
+      "confusion_matrix[[TN,FP],[FN,TP]]": [
+        [
+          16,
+          8
+        ],
+        [
+          4,
+          23
+        ]
+      ],
+      "errors": [
+        "The process felt biased against older candidates.",
+        "Disappointed by the lack of respect for my time.",
+        "Interviewers were distracted and unprepared.",
+        "The video interview kept freezing and nobody helped.",
+        "They respected my notice period without any pressure.",
+        "Recruiter note: candidate described the experience as stressful.",
+        "Good communication even when there were delays.",
+        "I couldn't have asked for a better experience."
+      ]
+    },
+    "svm_tfidf_noneg": {
+      "hparams": {
+        "lr": 0.1,
+        "lam": 0.01
+      },
+      "val_macro_f1": 0.6198,
+      "test": {
+        "accuracy": 0.6863,
+        "precision_0": 0.6818,
+        "recall_0": 0.625,
+        "f1_0": 0.6522,
+        "precision_1": 0.6897,
+        "recall_1": 0.7407,
+        "f1_1": 0.7143,
+        "macro_f1": 0.6832
+      },
+      "confusion_matrix[[TN,FP],[FN,TP]]": [
+        [
+          15,
+          9
+        ],
+        [
+          7,
+          20
+        ]
+      ],
+      "errors": [
+        "The process felt biased against older candidates.",
+        "Not satisfied with how my complaint was handled.",
+        "The recruiter disappeared halfway through the process.",
+        "Pleasant receptionist and a comfortable waiting area.",
+        "The interview room was noisy and uncomfortable.",
+        "Awful scheduling system, it double booked my slot.",
+        "The video interview kept freezing and nobody helped.",
+        "They respected my notice period without any pressure."
+      ]
+    },
+    "nn_tfidf_noneg": {
+      "hparams": {
+        "hidden": 64
+      },
+      "val_macro_f1": 0.6599,
+      "test": {
+        "accuracy": 0.6078,
+        "precision_0": 0.5625,
+        "recall_0": 0.75,
+        "f1_0": 0.6429,
+        "precision_1": 0.6842,
+        "recall_1": 0.4815,
+        "f1_1": 0.5652,
+        "macro_f1": 0.604
+      },
+      "confusion_matrix[[TN,FP],[FN,TP]]": [
+        [
+          18,
+          6
+        ],
+        [
+          14,
+          13
+        ]
+      ],
+      "errors": [
+        "I was impressed by how organised everything was.",
+        "The process felt biased against older candidates.",
+        "Hassle free application.",
+        "The recruiter disappeared halfway through the process.",
+        "Pleasant receptionist and a comfortable waiting area.",
+        "The interview room was noisy and uncomfortable.",
+        "Awful scheduling system, it double booked my slot.",
+        "Clear instructions for the online test."
+      ]
+    }
+  },
+  "w2v_oov_rate_on_feedback": 0.1514,
+  "example_negation_tokens": [
+    "NEG",
+    "NOT_happy",
+    "NEG",
+    "NOT_hear",
+    "NOT_back",
+    "NOT_but",
+    "NOT_recruiter",
+    "NEG",
+    "NOT_rude"
+  ],
+  "deployed_model": {
+    "features": "w2v_cv_corpus",
+    "model_type": "svm",
+    "val_macro_f1": 0.7390606182256122,
+    "hparams": {
+      "lr": 0.001,
+      "lam": 0.0001
+    }
+  }
+}

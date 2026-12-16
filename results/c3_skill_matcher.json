@@ -1,0 +1,430 @@
+{
+  "n_pairs": 133,
+  "n_positive": 86,
+  "raw_measures": {
+    "levenshtein": {
+      "0.5": {
+        "precision": 0.612,
+        "recall": 0.605,
+        "f1": 0.608,
+        "tp": 52,
+        "fp": 33,
+        "fn": 34
+      },
+      "0.6": {
+        "precision": 0.656,
+        "recall": 0.488,
+        "f1": 0.56,
+        "tp": 42,
+        "fp": 22,
+        "fn": 44
+      },
+      "0.7": {
+        "precision": 0.767,
+        "recall": 0.384,
+        "f1": 0.512,
+        "tp": 33,
+        "fp": 10,
+        "fn": 53
+      },
+      "0.75": {
+        "precision": 0.788,
+        "recall": 0.302,
+        "f1": 0.437,
+        "tp": 26,
+        "fp": 7,
+        "fn": 60
+      },
+      "0.8": {
+        "precision": 0.821,
+        "recall": 0.267,
+        "f1": 0.404,
+        "tp": 23,
+        "fp": 5,
+        "fn": 63
+      },
+      "0.85": {
+        "precision": 0.909,
+        "recall": 0.233,
+        "f1": 0.37,
+        "tp": 20,
+        "fp": 2,
+        "fn": 66
+      },
+      "0.9": {
+        "precision": 1.0,
+        "recall": 0.151,
+        "f1": 0.263,
+        "tp": 13,
+        "fp": 0,
+        "fn": 73
+      },
+      "0.95": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 86
+      }
+    },
+    "trigram_jaccard": {
+      "0.5": {
+        "precision": 0.86,
+        "recall": 0.43,
+        "f1": 0.574,
+        "tp": 37,
+        "fp": 6,
+        "fn": 49
+      },
+      "0.6": {
+        "precision": 0.96,
+        "recall": 0.279,
+        "f1": 0.432,
+        "tp": 24,
+        "fp": 1,
+        "fn": 62
+      },
+      "0.7": {
+        "precision": 1.0,
+        "recall": 0.07,
+        "f1": 0.13,
+        "tp": 6,
+        "fp": 0,
+        "fn": 80
+      },
+      "0.75": {
+        "precision": 1.0,
+        "recall": 0.047,
+        "f1": 0.089,
+        "tp": 4,
+        "fp": 0,
+        "fn": 82
+      },
+      "0.8": {
+        "precision": 1.0,
+        "recall": 0.012,
+        "f1": 0.023,
+        "tp": 1,
+        "fp": 0,
+        "fn": 85
+      },
+      "0.85": {
+        "precision": 1.0,
+        "recall": 0.012,
+        "f1": 0.023,
+        "tp": 1,
+        "fp": 0,
+        "fn": 85
+      },
+      "0.9": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 86
+      },
+      "0.95": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 86
+      }
+    },
+    "token_set": {
+      "0.5": {
+        "precision": 0.585,
+        "recall": 0.558,
+        "f1": 0.571,
+        "tp": 48,
+        "fp": 34,
+        "fn": 38
+      },
+      "0.6": {
+        "precision": 0.615,
+        "recall": 0.465,
+        "f1": 0.53,
+        "tp": 40,
+        "fp": 25,
+        "fn": 46
+      },
+      "0.7": {
+        "precision": 0.729,
+        "recall": 0.407,
+        "f1": 0.522,
+        "tp": 35,
+        "fp": 13,
+        "fn": 51
+      },
+      "0.75": {
+        "precision": 0.744,
+        "recall": 0.337,
+        "f1": 0.464,
+        "tp": 29,
+        "fp": 10,
+        "fn": 57
+      },
+      "0.8": {
+        "precision": 0.765,
+        "recall": 0.302,
+        "f1": 0.433,
+        "tp": 26,
+        "fp": 8,
+        "fn": 60
+      },
+      "0.85": {
+        "precision": 0.821,
+        "recall": 0.267,
+        "f1": 0.404,
+        "tp": 23,
+        "fp": 5,
+        "fn": 63
+      },
+      "0.9": {
+        "precision": 0.87,
+        "recall": 0.233,
+        "f1": 0.367,
+        "tp": 20,
+        "fp": 3,
+        "fn": 66
+      },
+      "0.95": {
+        "precision": 0.786,
+        "recall": 0.128,
+        "f1": 0.22,
+        "tp": 11,
+        "fp": 3,
+        "fn": 75
+      }
+    },
+    "hybrid": {
+      "0.5": {
+        "precision": 0.657,
+        "recall": 0.535,
+        "f1": 0.59,
+        "tp": 46,
+        "fp": 24,
+        "fn": 40
+      },
+      "0.6": {
+        "precision": 0.795,
+        "recall": 0.407,
+        "f1": 0.538,
+        "tp": 35,
+        "fp": 9,
+        "fn": 51
+      },
+      "0.7": {
+        "precision": 0.852,
+        "recall": 0.267,
+        "f1": 0.407,
+        "tp": 23,
+        "fp": 4,
+        "fn": 63
+      },
+      "0.75": {
+        "precision": 0.938,
+        "recall": 0.174,
+        "f1": 0.294,
+        "tp": 15,
+        "fp": 1,
+        "fn": 71
+      },
+      "0.8": {
+        "precision": 1.0,
+        "recall": 0.128,
+        "f1": 0.227,
+        "tp": 11,
+        "fp": 0,
+        "fn": 75
+      },
+      "0.85": {
+        "precision": 1.0,
+        "recall": 0.047,
+        "f1": 0.089,
+        "tp": 4,
+        "fp": 0,
+        "fn": 82
+      },
+      "0.9": {
+        "precision": 1.0,
+        "recall": 0.012,
+        "f1": 0.023,
+        "tp": 1,
+        "fp": 0,
+        "fn": 85
+      },
+      "0.95": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 86
+      }
+    }
+  },
+  "threshold_tuning": {
+    "dev_sweep": {
+      "0.6": {
+        "precision": 0.843,
+        "recall": 1.0,
+        "f1": 0.915,
+        "tp": 43,
+        "fp": 8,
+        "fn": 0
+      },
+      "0.65": {
+        "precision": 0.843,
+        "recall": 1.0,
+        "f1": 0.915,
+        "tp": 43,
+        "fp": 8,
+        "fn": 0
+      },
+      "0.7": {
+        "precision": 0.896,
+        "recall": 1.0,
+        "f1": 0.945,
+        "tp": 43,
+        "fp": 5,
+        "fn": 0
+      },
+      "0.75": {
+        "precision": 0.913,
+        "recall": 0.977,
+        "f1": 0.944,
+        "tp": 42,
+        "fp": 4,
+        "fn": 1
+      },
+      "0.8": {
+        "precision": 0.932,
+        "recall": 0.953,
+        "f1": 0.943,
+        "tp": 41,
+        "fp": 3,
+        "fn": 2
+      },
+      "0.85": {
+        "precision": 0.932,
+        "recall": 0.953,
+        "f1": 0.943,
+        "tp": 41,
+        "fp": 3,
+        "fn": 2
+      },
+      "0.9": {
+        "precision": 0.929,
+        "recall": 0.907,
+        "f1": 0.918,
+        "tp": 39,
+        "fp": 3,
+        "fn": 4
+      }
+    },
+    "chosen_threshold": 0.7,
+    "test_half": {
+      "precision": 0.955,
+      "recall": 0.977,
+      "f1": 0.966,
+      "tp": 42,
+      "fp": 2,
+      "fn": 1
+    }
+  },
+  "full_matcher": {
+    "precision": 0.924,
+    "recall": 0.988,
+    "f1": 0.955,
+    "tp": 85,
+    "fp": 7,
+    "fn": 1
+  },
+  "full_matcher_threshold": 0.7,
+  "failure_cases": [
+    {
+      "mention_a": "Pyhton",
+      "mention_b": "python",
+      "label": 1,
+      "type": "typo",
+      "sim_levenshtein": 0.667,
+      "sim_trigram_jaccard": 0.273,
+      "sim_token_set": 0.667,
+      "error": "FN"
+    },
+    {
+      "mention_a": "Sales",
+      "mention_b": "Sales tax",
+      "label": 0,
+      "type": "confusable",
+      "sim_levenshtein": 0.556,
+      "sim_trigram_jaccard": 0.6,
+      "sim_token_set": 1.0,
+      "error": "FP"
+    },
+    {
+      "mention_a": "Lean",
+      "mention_b": "Lean cuisine",
+      "label": 0,
+      "type": "confusable",
+      "sim_levenshtein": 0.333,
+      "sim_trigram_jaccard": 0.385,
+      "sim_token_set": 1.0,
+      "error": "FP"
+    },
+    {
+      "mention_a": "Audit",
+      "mention_b": "Audio",
+      "label": 0,
+      "type": "confusable",
+      "sim_levenshtein": 0.8,
+      "sim_trigram_jaccard": 0.5,
+      "sim_token_set": 0.8,
+      "error": "FP"
+    },
+    {
+      "mention_a": "PowerPoint",
+      "mention_b": "Power Point Tracking",
+      "label": 0,
+      "type": "confusable",
+      "sim_levenshtein": 0.5,
+      "sim_trigram_jaccard": 0.409,
+      "sim_token_set": 0.35,
+      "error": "FP"
+    },
+    {
+      "mention_a": "Catering",
+      "mention_b": "Cratering",
+      "label": 0,
+      "type": "confusable",
+      "sim_levenshtein": 0.889,
+      "sim_trigram_jaccard": 0.583,
+      "sim_token_set": 0.889,
+      "error": "FP"
+    },
+    {
+      "mention_a": "Baking",
+      "mention_b": "Banking",
+      "label": 0,
+      "type": "confusable",
+      "sim_levenshtein": 0.857,
+      "sim_trigram_jaccard": 0.5,
+      "sim_token_set": 0.857,
+      "error": "FP"
+    },
+    {
+      "mention_a": "Budgeting",
+      "mention_b": "Budget hotel",
+      "label": 0,
+      "type": "confusable",
+      "sim_levenshtein": 0.5,
+      "sim_trigram_jaccard": 0.353,
+      "sim_token_set": 0.5,
+      "error": "FP"
+    }
+  ]
+}

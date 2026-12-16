@@ -1,0 +1,28 @@
+IT Support Engineer (Infrastructure & Service Desk)
+
+About the role
+We are a growing logistics software company looking for an IT Support Engineer to join our infrastructure team. You will be the second line of support for around 400 employees across three offices and will help us modernise our internal systems.
+
+What you will do
+- Provide 1st and 2nd line technical support for Windows 10/11 and macOS desktops, laptops, printers and mobile devices through our ticketing system (ServiceNow).
+- Administer Active Directory, Group Policy and Microsoft 365 / Office 365 accounts, including Exchange Online mailboxes, Teams and SharePoint permissions.
+- Install, configure and troubleshoot network equipment: switches, routers, firewalls, VPN and Wi-Fi access points. Diagnose TCP/IP, DNS and DHCP issues.
+- Maintain Windows Server 2016/2019 and Linux (Ubuntu, Red Hat) servers, including patching, backups and disaster recovery tests.
+- Support virtualised infrastructure running on VMware vSphere and Hyper-V, and help migrate workloads to Microsoft Azure and AWS.
+- Write scripts in PowerShell, Bash or Python3 to automate user onboarding, asset inventory and log monitoring.
+- Query and maintain small SQL databases (MySQL, MS SQL Server) used by internal tools.
+- Document procedures in the knowledge base and train end users on new software.
+- Follow ITIL processes for incident, problem and change management, and keep the asset register up to date.
+
+What we are looking for
+- 2+ years of experience in an IT support, help desk or system administrator role.
+- Solid troubleshooting skills across hardware, software and networking.
+- Hands-on experience with Active Directory, Microsoft 365 and Windows Server.
+- Working knowledge of networking fundamentals (LAN/WAN, TCP/IP, VLANs, firewalls).
+- Some scripting experience (PowerShell, Python or Bash) is a strong plus.
+- Certifications such as CompTIA A+, Network+, CCNA, MCSA or ITIL Foundation are desirable.
+- A degree in Computer Science, Information Technology or a related field, or equivalent experience.
+- Excellent communication and customer service skills; you can explain technical problems to non-technical colleagues.
+
+What we offer
+Hybrid working, a training budget for certifications, 28 days of holiday and a friendly team that values documentation and continuous improvement.

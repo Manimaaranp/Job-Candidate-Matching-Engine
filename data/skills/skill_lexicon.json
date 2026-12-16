@@ -1,0 +1,743 @@
+{
+ "python": [
+  "python",
+  "python3",
+  "python 3",
+  "python2",
+  "py"
+ ],
+ "java": [
+  "java",
+  "java se",
+  "java ee",
+  "j2ee",
+  "core java"
+ ],
+ "javascript": [
+  "javascript",
+  "js",
+  "java script",
+  "ecmascript",
+  "es6"
+ ],
+ "typescript": [
+  "typescript"
+ ],
+ "c++": [
+  "c++",
+  "cpp",
+  "c plus plus"
+ ],
+ "c#": [
+  "c#",
+  "c sharp",
+  "csharp"
+ ],
+ ".net": [
+  ".net",
+  "dotnet",
+  "asp.net",
+  "vb.net"
+ ],
+ "sql": [
+  "sql",
+  "mysql",
+  "ms sql",
+  "mssql",
+  "sql server",
+  "microsoft sql server",
+  "t-sql",
+  "pl/sql",
+  "postgresql",
+  "postgres",
+  "sqlite",
+  "oracle sql",
+  "ms sql server"
+ ],
+ "nosql": [
+  "nosql",
+  "mongodb",
+  "mongo",
+  "cassandra"
+ ],
+ "html/css": [
+  "html",
+  "html5",
+  "css",
+  "css3",
+  "xhtml"
+ ],
+ "php": [
+  "php"
+ ],
+ "r": [
+  "r programming",
+  "r studio",
+  "rstudio"
+ ],
+ "matlab": [
+  "matlab"
+ ],
+ "scikit-learn": [
+  "scikit-learn",
+  "sklearn",
+  "scikit learn"
+ ],
+ "machine learning": [
+  "machine learning",
+  "ml"
+ ],
+ "linux": [
+  "linux",
+  "ubuntu",
+  "red hat",
+  "redhat",
+  "centos",
+  "unix"
+ ],
+ "windows server": [
+  "windows server",
+  "windows server 2016",
+  "windows server 2019",
+  "windows 2012 server"
+ ],
+ "windows": [
+  "windows",
+  "windows 10",
+  "windows 11",
+  "windows 7",
+  "windows xp"
+ ],
+ "macos": [
+  "macos",
+  "mac os",
+  "os x",
+  "osx"
+ ],
+ "active directory": [
+  "active directory",
+  "group policy"
+ ],
+ "microsoft 365": [
+  "microsoft 365",
+  "office 365",
+  "o365",
+  "m365"
+ ],
+ "networking": [
+  "networking",
+  "tcp/ip",
+  "tcp ip",
+  "lan",
+  "wan",
+  "vlan",
+  "dns",
+  "dhcp",
+  "routers",
+  "switches"
+ ],
+ "firewall": [
+  "firewall",
+  "firewalls"
+ ],
+ "vpn": [
+  "vpn"
+ ],
+ "vmware": [
+  "vmware",
+  "vsphere",
+  "esxi"
+ ],
+ "hyper-v": [
+  "hyper-v",
+  "hyperv"
+ ],
+ "azure": [
+  "azure",
+  "microsoft azure"
+ ],
+ "aws": [
+  "aws",
+  "amazon web services",
+  "ec2",
+  "s3"
+ ],
+ "powershell": [
+  "powershell",
+  "power shell"
+ ],
+ "bash": [
+  "bash",
+  "shell scripting",
+  "shell script"
+ ],
+ "servicenow": [
+  "servicenow",
+  "service now"
+ ],
+ "itil": [
+  "itil",
+  "itil foundation"
+ ],
+ "help desk": [
+  "help desk",
+  "helpdesk",
+  "service desk",
+  "technical support",
+  "desktop support"
+ ],
+ "troubleshooting": [
+  "troubleshooting",
+  "troubleshoot"
+ ],
+ "ccna": [
+  "ccna",
+  "cisco certified network associate"
+ ],
+ "comptia": [
+  "comptia",
+  "a+",
+  "network+",
+  "security+",
+  "comptia a+"
+ ],
+ "mcsa": [
+  "mcsa",
+  "mcse"
+ ],
+ "exchange": [
+  "exchange",
+  "exchange server",
+  "exchange online"
+ ],
+ "sharepoint": [
+  "sharepoint"
+ ],
+ "git": [
+  "git",
+  "github",
+  "gitlab"
+ ],
+ "docker": [
+  "docker",
+  "kubernetes"
+ ],
+ "solidworks": [
+  "solidworks",
+  "solid works"
+ ],
+ "autocad": [
+  "autocad",
+  "auto cad",
+  "acad"
+ ],
+ "creo": [
+  "creo",
+  "pro/engineer",
+  "pro engineer",
+  "proe"
+ ],
+ "ansys": [
+  "ansys"
+ ],
+ "fea": [
+  "fea",
+  "finite element analysis",
+  "finite element"
+ ],
+ "gd&t": [
+  "gd&t",
+  "geometric dimensioning and tolerancing",
+  "gdt"
+ ],
+ "fmea": [
+  "fmea",
+  "failure mode and effects analysis"
+ ],
+ "root cause analysis": [
+  "root cause analysis",
+  "rca"
+ ],
+ "six sigma": [
+  "six sigma",
+  "lean six sigma",
+  "6 sigma"
+ ],
+ "lean manufacturing": [
+  "lean manufacturing",
+  "lean",
+  "kaizen"
+ ],
+ "iso 9001": [
+  "iso 9001",
+  "iso9001"
+ ],
+ "hvac": [
+  "hvac"
+ ],
+ "plc": [
+  "plc",
+  "programmable logic controller"
+ ],
+ "thermodynamics": [
+  "thermodynamics"
+ ],
+ "cad": [
+  "cad",
+  "computer aided design"
+ ],
+ "project management": [
+  "project management",
+  "pmp",
+  "project manager"
+ ],
+ "excel": [
+  "excel",
+  "microsoft excel",
+  "ms excel",
+  "spreadsheets",
+  "spreadsheet"
+ ],
+ "vba": [
+  "vba",
+  "macros",
+  "excel macros"
+ ],
+ "pivot tables": [
+  "pivot tables",
+  "pivot table",
+  "pivottables",
+  "vlookup",
+  "xlookup"
+ ],
+ "financial modeling": [
+  "financial modeling",
+  "financial modelling",
+  "financial models",
+  "financial model"
+ ],
+ "forecasting": [
+  "forecasting",
+  "forecasts",
+  "forecast"
+ ],
+ "budgeting": [
+  "budgeting",
+  "budgets",
+  "budget"
+ ],
+ "variance analysis": [
+  "variance analysis",
+  "variance analyses"
+ ],
+ "financial analysis": [
+  "financial analysis",
+  "financial analyst"
+ ],
+ "financial reporting": [
+  "financial reporting",
+  "financial statements",
+  "management reporting"
+ ],
+ "accounting": [
+  "accounting",
+  "accountant",
+  "bookkeeping"
+ ],
+ "general ledger": [
+  "general ledger"
+ ],
+ "reconciliation": [
+  "reconciliation",
+  "reconciliations",
+  "account reconciliation",
+  "bank reconciliations"
+ ],
+ "accounts payable": [
+  "accounts payable",
+  "a/p"
+ ],
+ "accounts receivable": [
+  "accounts receivable",
+  "a/r"
+ ],
+ "gaap": [
+  "gaap",
+  "us gaap"
+ ],
+ "ifrs": [
+  "ifrs"
+ ],
+ "audit": [
+  "audit",
+  "auditing",
+  "internal audit"
+ ],
+ "sap": [
+  "sap",
+  "sap erp",
+  "sap fico"
+ ],
+ "oracle": [
+  "oracle",
+  "oracle financials",
+  "oracle erp"
+ ],
+ "erp": [
+  "erp"
+ ],
+ "quickbooks": [
+  "quickbooks",
+  "quick books"
+ ],
+ "power bi": [
+  "power bi",
+  "powerbi"
+ ],
+ "tableau": [
+  "tableau"
+ ],
+ "valuation": [
+  "valuation",
+  "dcf",
+  "npv",
+  "irr"
+ ],
+ "cpa": [
+  "cpa",
+  "certified public accountant"
+ ],
+ "cfa": [
+  "cfa",
+  "chartered financial analyst"
+ ],
+ "payroll": [
+  "payroll",
+  "payroll processing"
+ ],
+ "recruitment": [
+  "recruitment",
+  "recruiting",
+  "talent acquisition",
+  "recruiter",
+  "sourcing"
+ ],
+ "onboarding": [
+  "onboarding",
+  "on-boarding",
+  "new hire orientation",
+  "orientation"
+ ],
+ "employee relations": [
+  "employee relations",
+  "labor relations",
+  "labour relations"
+ ],
+ "performance management": [
+  "performance management",
+  "performance reviews",
+  "performance appraisals"
+ ],
+ "benefits administration": [
+  "benefits administration",
+  "benefits",
+  "compensation and benefits"
+ ],
+ "hris": [
+  "hris",
+  "hrms",
+  "workday",
+  "adp",
+  "peoplesoft"
+ ],
+ "employment law": [
+  "employment law",
+  "labor law",
+  "labour law",
+  "eeo",
+  "fmla",
+  "flsa"
+ ],
+ "training and development": [
+  "training and development",
+  "training",
+  "employee development"
+ ],
+ "shrm": [
+  "shrm",
+  "shrm-cp",
+  "phr",
+  "sphr",
+  "cipd"
+ ],
+ "interviewing": [
+  "interviewing",
+  "interviews",
+  "interview"
+ ],
+ "conflict resolution": [
+  "conflict resolution"
+ ],
+ "salesforce": [
+  "salesforce",
+  "salesforce.com",
+  "sfdc"
+ ],
+ "crm": [
+  "crm",
+  "customer relationship management",
+  "hubspot"
+ ],
+ "b2b sales": [
+  "b2b sales",
+  "b2b",
+  "business to business"
+ ],
+ "cold calling": [
+  "cold calling",
+  "cold calls"
+ ],
+ "lead generation": [
+  "lead generation",
+  "prospecting",
+  "leads"
+ ],
+ "negotiation": [
+  "negotiation",
+  "negotiating",
+  "negotiations"
+ ],
+ "account management": [
+  "account management",
+  "account manager",
+  "key accounts"
+ ],
+ "business development": [
+  "business development"
+ ],
+ "customer service": [
+  "customer service",
+  "customer care",
+  "client service"
+ ],
+ "retail sales": [
+  "retail sales",
+  "retail"
+ ],
+ "merchandising": [
+  "merchandising",
+  "visual merchandising"
+ ],
+ "sales": [
+  "sales",
+  "selling"
+ ],
+ "registered nurse": [
+  "registered nurse",
+  "rn",
+  "nursing"
+ ],
+ "bsn": [
+  "bsn",
+  "bachelor of science in nursing"
+ ],
+ "bls": [
+  "bls",
+  "basic life support",
+  "cpr"
+ ],
+ "acls": [
+  "acls",
+  "advanced cardiac life support"
+ ],
+ "patient care": [
+  "patient care",
+  "patient assessment"
+ ],
+ "medication administration": [
+  "medication administration",
+  "administer medications"
+ ],
+ "iv therapy": [
+  "iv therapy",
+  "intravenous"
+ ],
+ "emr": [
+  "emr",
+  "ehr",
+  "electronic medical records",
+  "epic",
+  "cerner",
+  "meditech"
+ ],
+ "phlebotomy": [
+  "phlebotomy"
+ ],
+ "wound care": [
+  "wound care"
+ ],
+ "infection control": [
+  "infection control"
+ ],
+ "hipaa": [
+  "hipaa"
+ ],
+ "icu": [
+  "icu",
+  "intensive care"
+ ],
+ "telemetry": [
+  "telemetry"
+ ],
+ "cna": [
+  "cna",
+  "certified nursing assistant"
+ ],
+ "lpn": [
+  "lpn",
+  "licensed practical nurse"
+ ],
+ "lesson planning": [
+  "lesson planning",
+  "lesson plans",
+  "lesson plan"
+ ],
+ "curriculum development": [
+  "curriculum development",
+  "curriculum"
+ ],
+ "classroom management": [
+  "classroom management"
+ ],
+ "special education": [
+  "special education",
+  "iep",
+  "special needs"
+ ],
+ "differentiated instruction": [
+  "differentiated instruction",
+  "differentiation"
+ ],
+ "student assessment": [
+  "student assessment",
+  "assessment",
+  "grading"
+ ],
+ "teaching certification": [
+  "teaching certification",
+  "teaching license",
+  "teaching licence",
+  "qts",
+  "pgce"
+ ],
+ "google classroom": [
+  "google classroom"
+ ],
+ "smart board": [
+  "smart board",
+  "smartboard",
+  "interactive whiteboard"
+ ],
+ "mathematics": [
+  "mathematics",
+  "math",
+  "maths"
+ ],
+ "science": [
+  "science",
+  "biology",
+  "chemistry",
+  "physics"
+ ],
+ "tutoring": [
+  "tutoring",
+  "tutor"
+ ],
+ "food safety": [
+  "food safety",
+  "servsafe",
+  "food hygiene",
+  "food handling"
+ ],
+ "haccp": [
+  "haccp"
+ ],
+ "menu planning": [
+  "menu planning",
+  "menu development",
+  "menus"
+ ],
+ "food preparation": [
+  "food preparation",
+  "food prep",
+  "prep cook"
+ ],
+ "inventory control": [
+  "inventory control",
+  "inventory management",
+  "inventory",
+  "stock control"
+ ],
+ "food cost": [
+  "food cost",
+  "food costing",
+  "cost control"
+ ],
+ "catering": [
+  "catering",
+  "banquets",
+  "banquet"
+ ],
+ "culinary arts": [
+  "culinary arts",
+  "culinary",
+  "culinary degree"
+ ],
+ "baking": [
+  "baking",
+  "pastry"
+ ],
+ "sanitation": [
+  "sanitation",
+  "cleaning"
+ ],
+ "line cook": [
+  "line cook",
+  "chef de partie"
+ ],
+ "sous chef": [
+  "sous chef"
+ ],
+ "kitchen management": [
+  "kitchen management",
+  "kitchen supervisor",
+  "kitchen manager"
+ ],
+ "microsoft office": [
+  "microsoft office",
+  "ms office",
+  "office suite"
+ ],
+ "word": [
+  "microsoft word",
+  "ms word"
+ ],
+ "powerpoint": [
+  "powerpoint",
+  "power point",
+  "ms powerpoint"
+ ],
+ "leadership": [
+  "leadership",
+  "team leadership"
+ ],
+ "communication": [
+  "communication",
+  "communication skills"
+ ],
+ "data analysis": [
+  "data analysis",
+  "data analytics",
+  "analytics"
+ ]
+}

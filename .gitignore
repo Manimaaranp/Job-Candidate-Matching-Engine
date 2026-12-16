@@ -1,0 +1,10 @@
+# raw Kaggle data is not redistributed - download it yourself (see README)
+data/raw/*.csv
+data/raw/resumes/
+artifacts/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store

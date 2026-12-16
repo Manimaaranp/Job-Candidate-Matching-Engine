@@ -1,0 +1,337 @@
+id,text,label,kind
+fb001,The recruiter was friendly and kept me updated at every stage.,positive,candidate_feedback
+fb002,"Really smooth application process, took less than ten minutes.",positive,candidate_feedback
+fb003,I appreciated the quick response after my interview.,positive,candidate_feedback
+fb004,"Great communication from the hiring team, very professional.",positive,candidate_feedback
+fb005,The interviewer made me feel relaxed and asked fair questions.,positive,candidate_feedback
+fb006,Clear job description and the role matched what was advertised.,positive,candidate_feedback
+fb007,"I got detailed feedback even though I was not selected, thank you.",positive,candidate_feedback
+fb008,"Lovely experience overall, the team was welcoming.",positive,candidate_feedback
+fb009,The online form was easy to use and saved my progress.,positive,candidate_feedback
+fb010,Scheduling the interview was simple and flexible.,positive,candidate_feedback
+fb011,Very transparent about salary and benefits from the start.,positive,candidate_feedback
+fb012,I felt respected throughout the whole process.,positive,candidate_feedback
+fb013,The recruiter answered all my questions promptly.,positive,candidate_feedback
+fb014,"Fast turnaround, I had an offer within a week.",positive,candidate_feedback
+fb015,Interview panel was well prepared and knew my CV.,positive,candidate_feedback
+fb016,Helpful reminders before each interview stage.,positive,candidate_feedback
+fb017,"Not a single problem with the portal, it worked perfectly.",positive,candidate_feedback
+fb018,The video interview ran without any technical issues.,positive,candidate_feedback
+fb019,They explained the next steps clearly after each round.,positive,candidate_feedback
+fb020,Honest and open conversation about the team culture.,positive,candidate_feedback
+fb021,"Positive experience, I would apply again.",positive,candidate_feedback
+fb022,Recruiter went out of her way to help me prepare.,positive,candidate_feedback
+fb023,Feedback was constructive and genuinely useful.,positive,candidate_feedback
+fb024,I was impressed by how organised everything was.,positive,candidate_feedback
+fb025,Thank you for a fair and pleasant process.,positive,candidate_feedback
+fb026,The assessment task was relevant and not too long.,positive,candidate_feedback
+fb027,Good communication even when there were delays.,positive,candidate_feedback
+fb028,I liked that they called me personally to give the news.,positive,candidate_feedback
+fb029,Very friendly HR staff and a clear timeline.,positive,candidate_feedback
+fb030,The site visit was well organised and informative.,positive,candidate_feedback
+fb031,Everyone I met was kind and professional.,positive,candidate_feedback
+fb032,Quick confirmation email after I submitted my CV.,positive,candidate_feedback
+fb033,Interview questions were relevant to the actual job.,positive,candidate_feedback
+fb034,"Not bad at all, actually one of the better processes I have had.",positive,candidate_feedback
+fb035,"I wasn't expecting such a quick reply, pleasantly surprised.",positive,candidate_feedback
+fb036,The recruiter was patient and supportive.,positive,candidate_feedback
+fb037,Smooth onboarding paperwork after the offer.,positive,candidate_feedback
+fb038,They respected my notice period without any pressure.,positive,candidate_feedback
+fb039,Excellent candidate experience from start to finish.,positive,candidate_feedback
+fb040,I appreciated the flexibility with interview times.,positive,candidate_feedback
+fb041,The process was straightforward and well explained.,positive,candidate_feedback
+fb042,Great to have a single point of contact throughout.,positive,candidate_feedback
+fb043,"Clear, quick and respectful, nothing to complain about.",positive,candidate_feedback
+fb044,I had no issues at all with the application.,positive,candidate_feedback
+fb045,The hiring manager was approachable and engaging.,positive,candidate_feedback
+fb046,Received a thoughtful rejection with tips for next time.,positive,candidate_feedback
+fb047,The job portal is intuitive and modern.,positive,candidate_feedback
+fb048,Communication was timely and polite.,positive,candidate_feedback
+fb049,"I enjoyed the interview, it felt like a real conversation.",positive,candidate_feedback
+fb050,"Very efficient process, well done.",positive,candidate_feedback
+fb051,Recruiter note: candidate was very happy with the interview experience.,positive,recruiter_note
+fb052,Recruiter note: candidate thanked us for the quick decision.,positive,recruiter_note
+fb053,Recruiter note: positive feedback about the panel's professionalism.,positive,recruiter_note
+fb054,Recruiter note: candidate said the process was the best she had experienced.,positive,recruiter_note
+fb055,Recruiter note: candidate appreciated the transparency on pay.,positive,recruiter_note
+fb056,Recruiter note: candidate enjoyed meeting the team.,positive,recruiter_note
+fb057,Recruiter note: candidate found the assessment fair and interesting.,positive,recruiter_note
+fb058,"Recruiter note: smooth process, candidate accepted the offer.",positive,recruiter_note
+fb059,Recruiter note: candidate praised the clear communication.,positive,recruiter_note
+fb060,Recruiter note: candidate liked the flexible scheduling.,positive,recruiter_note
+fb061,The test was challenging but fair.,positive,candidate_feedback
+fb062,I never felt rushed during the interview.,positive,candidate_feedback
+fb063,There was never any confusion about the next step.,positive,candidate_feedback
+fb064,"No complaints, everything went as promised.",positive,candidate_feedback
+fb065,"Nothing negative to report, a well run process.",positive,candidate_feedback
+fb066,The recruiter was always available when I had questions.,positive,candidate_feedback
+fb067,I was kept informed even when the role was put on hold.,positive,candidate_feedback
+fb068,Interviewers were punctual and well prepared.,positive,candidate_feedback
+fb069,Thanks for the warm welcome on the assessment day.,positive,candidate_feedback
+fb070,Super easy to upload my documents.,positive,candidate_feedback
+fb071,The chatbot actually answered my question correctly.,positive,candidate_feedback
+fb072,Very supportive recruiter who championed my application.,positive,candidate_feedback
+fb073,"Professional, friendly and quick.",positive,candidate_feedback
+fb074,The process exceeded my expectations.,positive,candidate_feedback
+fb075,"Good experience, clear expectations and timely updates.",positive,candidate_feedback
+fb076,They made reasonable adjustments for my disability without fuss.,positive,candidate_feedback
+fb077,"Accessible application form, worked well with my screen reader.",positive,candidate_feedback
+fb078,I felt the interviewers genuinely listened to me.,positive,candidate_feedback
+fb079,The phone screen was short and to the point.,positive,candidate_feedback
+fb080,Received the contract quickly and it was accurate.,positive,candidate_feedback
+fb081,A pleasure to deal with this company.,positive,candidate_feedback
+fb082,Really appreciated the feedback call after the final round.,positive,candidate_feedback
+fb083,"Fair, respectful and efficient.",positive,candidate_feedback
+fb084,The job advert was honest about the challenges of the role.,positive,candidate_feedback
+fb085,Everything was well coordinated between HR and the manager.,positive,candidate_feedback
+fb086,My recruiter was enthusiastic and encouraging.,positive,candidate_feedback
+fb087,The interview was well structured and easy to follow.,positive,candidate_feedback
+fb088,"I liked the short application, no need to retype my CV.",positive,candidate_feedback
+fb089,Impressive speed from application to offer.,positive,candidate_feedback
+fb090,"Very good experience, thank you to the whole team.",positive,candidate_feedback
+fb091,Helpful information pack before the interview day.,positive,candidate_feedback
+fb092,Clear instructions for the online test.,positive,candidate_feedback
+fb093,The hiring process felt modern and candidate focused.,positive,candidate_feedback
+fb094,"Quick, simple and friendly.",positive,candidate_feedback
+fb095,They were flexible when I needed to reschedule.,positive,candidate_feedback
+fb096,Great feedback and a genuine interest in my career goals.,positive,candidate_feedback
+fb097,Process was not complicated at all.,positive,candidate_feedback
+fb098,"Didn't have to wait long for a decision, which I appreciated.",positive,candidate_feedback
+fb099,Never had to chase anyone for an update.,positive,candidate_feedback
+fb100,Courteous staff and a comfortable interview room.,positive,candidate_feedback
+fb101,"The recruiter remembered details from our first call, which felt personal.",positive,candidate_feedback
+fb102,Easy to find information about the company values.,positive,candidate_feedback
+fb103,The salary offered was competitive and as advertised.,positive,candidate_feedback
+fb104,I had a really positive impression of the company.,positive,candidate_feedback
+fb105,"Well organised group assessment, everyone was treated fairly.",positive,candidate_feedback
+fb106,The feedback email was kind and specific.,positive,candidate_feedback
+fb107,They gave me enough time to prepare for the case study.,positive,candidate_feedback
+fb108,The interview stages were explained upfront.,positive,candidate_feedback
+fb109,I loved how quickly they got back to me.,positive,candidate_feedback
+fb110,Good experience even though I didn't get the job.,positive,candidate_feedback
+fb111,I didn't get the role but the feedback was very helpful.,positive,candidate_feedback
+fb112,Not the outcome I hoped for but a very respectful process.,positive,candidate_feedback
+fb113,"Although I was rejected, the process was fair and kind.",positive,candidate_feedback
+fb114,Short wait times and friendly people.,positive,candidate_feedback
+fb115,Clear and honest communication throughout.,positive,candidate_feedback
+fb116,Thank you for keeping me in the loop.,positive,candidate_feedback
+fb117,The interviewer was encouraging and supportive.,positive,candidate_feedback
+fb118,"Wonderful experience, highly recommend applying here.",positive,candidate_feedback
+fb119,A well thought out process with no surprises.,positive,candidate_feedback
+fb120,Great job portal and fast response.,positive,candidate_feedback
+fb121,Recruiter note: candidate commented on how efficient the process was.,positive,recruiter_note
+fb122,Recruiter note: candidate felt welcomed and valued.,positive,recruiter_note
+fb123,Recruiter note: candidate gave five stars for the experience.,positive,recruiter_note
+fb124,Recruiter note: candidate described the interview as engaging.,positive,recruiter_note
+fb125,Recruiter note: candidate was satisfied with the speed of feedback.,positive,recruiter_note
+fb126,Recruiter note: candidate recommended us to a friend.,positive,recruiter_note
+fb127,Recruiter note: candidate liked the structured interview.,positive,recruiter_note
+fb128,"Recruiter note: very positive conversation, candidate excited to join.",positive,recruiter_note
+fb129,Recruiter note: candidate said communication was excellent.,positive,recruiter_note
+fb130,Recruiter note: candidate appreciated the detailed job description.,positive,recruiter_note
+fb131,"Absolutely no issues, very happy.",positive,candidate_feedback
+fb132,"Nice people, quick process, good questions.",positive,candidate_feedback
+fb133,Felt like they really wanted to get to know me.,positive,candidate_feedback
+fb134,The portal sent helpful status updates.,positive,candidate_feedback
+fb135,Not once did I feel ignored.,positive,candidate_feedback
+fb136,Very considerate interviewers.,positive,candidate_feedback
+fb137,The recruiter gave me honest advice about the role.,positive,candidate_feedback
+fb138,I appreciated the realistic job preview.,positive,candidate_feedback
+fb139,Smooth and stress free.,positive,candidate_feedback
+fb140,The final interview was enjoyable.,positive,candidate_feedback
+fb141,Overall a positive and professional experience.,positive,candidate_feedback
+fb142,"Very responsive team, emails answered the same day.",positive,candidate_feedback
+fb143,The interview was challenging in a good way.,positive,candidate_feedback
+fb144,They followed up exactly when they said they would.,positive,candidate_feedback
+fb145,Kind and efficient recruiters.,positive,candidate_feedback
+fb146,Great to receive feedback within two days.,positive,candidate_feedback
+fb147,I liked the mix of technical and personal questions.,positive,candidate_feedback
+fb148,The recruitment team was helpful and well informed.,positive,candidate_feedback
+fb149,"Fantastic experience, I felt valued as a candidate.",positive,candidate_feedback
+fb150,The process was quick and well managed.,positive,candidate_feedback
+fb151,A good balance of speed and thoroughness.,positive,candidate_feedback
+fb152,Clear communication about the reason for the delay.,positive,candidate_feedback
+fb153,The video call link worked first time.,positive,candidate_feedback
+fb154,Easy parking and clear directions to the office.,positive,candidate_feedback
+fb155,Pleasant receptionist and a comfortable waiting area.,positive,candidate_feedback
+fb156,Thanks for the honest conversation about career progression.,positive,candidate_feedback
+fb157,The recruiter was knowledgeable about the team.,positive,candidate_feedback
+fb158,I would recommend this company to other job seekers.,positive,candidate_feedback
+fb159,"Good structure, good people, good outcome.",positive,candidate_feedback
+fb160,Excellent follow up after the interview.,positive,candidate_feedback
+fb161,The process was fair and the questions were reasonable.,positive,candidate_feedback
+fb162,Hassle free application.,positive,candidate_feedback
+fb163,I was happy with how the whole thing was handled.,positive,candidate_feedback
+fb164,The interview day was well paced.,positive,candidate_feedback
+fb165,They made me feel like a valued candidate.,positive,candidate_feedback
+fb166,Quick reply and a friendly tone.,positive,candidate_feedback
+fb167,I couldn't have asked for a better experience.,positive,candidate_feedback
+fb168,"No unnecessary steps, very efficient.",positive,candidate_feedback
+fb169,They kept their promises about the timeline.,positive,candidate_feedback
+fb170,The offer letter was clear and easy to understand.,positive,candidate_feedback
+fb171,Prompt and polite responses every time.,positive,candidate_feedback
+fb172,Great organisation and communication.,positive,candidate_feedback
+fb173,Interview feedback was balanced and constructive.,positive,candidate_feedback
+fb174,"Excellent recruiter, very human approach.",positive,candidate_feedback
+fb175,"Simple and quick, exactly how it should be.",positive,candidate_feedback
+fb176,Really positive interaction with the hiring manager.,positive,candidate_feedback
+fb177,The process felt genuine and personal.,positive,candidate_feedback
+fb178,I received a call back within 24 hours.,positive,candidate_feedback
+fb179,They were upfront about remote working options.,positive,candidate_feedback
+fb180,"Friendly, professional and quick to respond.",positive,candidate_feedback
+fb181,Pleasant experience and a clear outcome.,positive,candidate_feedback
+fb182,I never heard back after my second interview.,negative,candidate_feedback
+fb183,The application portal crashed twice and I lost my answers.,negative,candidate_feedback
+fb184,"Terrible communication, nobody replied to my emails.",negative,candidate_feedback
+fb185,The interviewer was rude and kept checking his phone.,negative,candidate_feedback
+fb186,I waited six weeks for a generic rejection email.,negative,candidate_feedback
+fb187,The job description had nothing to do with the actual role.,negative,candidate_feedback
+fb188,"Very disorganised, the interview was rescheduled three times.",negative,candidate_feedback
+fb189,I was ghosted after the final round.,negative,candidate_feedback
+fb190,The online test was far too long for an entry level role.,negative,candidate_feedback
+fb191,Not happy with how I was treated during the interview.,negative,candidate_feedback
+fb192,The recruiter did not know anything about the position.,negative,candidate_feedback
+fb193,"No feedback at all, even after I asked twice.",negative,candidate_feedback
+fb194,"Salary was never mentioned until the very end, a waste of time.",negative,candidate_feedback
+fb195,The video interview kept freezing and nobody helped.,negative,candidate_feedback
+fb196,I felt the panel had already made up their mind.,negative,candidate_feedback
+fb197,Questions were inappropriate and personal.,negative,candidate_feedback
+fb198,The process was slow and frustrating.,negative,candidate_feedback
+fb199,"I had to re-enter my whole CV into the form, very annoying.",negative,candidate_feedback
+fb200,The recruiter was pushy and unprofessional.,negative,candidate_feedback
+fb201,Interview started 40 minutes late with no apology.,negative,candidate_feedback
+fb202,The rejection email had someone else's name in it.,negative,candidate_feedback
+fb203,"Terrible experience, I will not apply again.",negative,candidate_feedback
+fb204,Not a good experience at all.,negative,candidate_feedback
+fb205,I didn't receive any confirmation that my application was submitted.,negative,candidate_feedback
+fb206,Nobody showed up for my scheduled phone screen.,negative,candidate_feedback
+fb207,The assessment centre was chaotic and badly run.,negative,candidate_feedback
+fb208,"They asked about my age and family plans, which is unacceptable.",negative,candidate_feedback
+fb209,Too many interview rounds for a junior position.,negative,candidate_feedback
+fb210,I was never told the outcome of my application.,negative,candidate_feedback
+fb211,The portal would not accept my PDF file.,negative,candidate_feedback
+fb212,The interviewer seemed bored and uninterested.,negative,candidate_feedback
+fb213,Communication was poor and inconsistent.,negative,candidate_feedback
+fb214,Very disappointing process.,negative,candidate_feedback
+fb215,They offered a much lower salary than advertised.,negative,candidate_feedback
+fb216,The hiring manager was dismissive of my experience.,negative,candidate_feedback
+fb217,Not impressed with the lack of updates.,negative,candidate_feedback
+fb218,I was not given any information about the next steps.,negative,candidate_feedback
+fb219,The phone line for candidates never works.,negative,candidate_feedback
+fb220,Feedback was vague and not helpful at all.,negative,candidate_feedback
+fb221,Unclear instructions for the technical test.,negative,candidate_feedback
+fb222,I felt like just a number.,negative,candidate_feedback
+fb223,The recruiter kept calling me by the wrong name.,negative,candidate_feedback
+fb224,"The process took three months, far too long.",negative,candidate_feedback
+fb225,They cancelled the interview an hour before it started.,negative,candidate_feedback
+fb226,The chatbot was useless and couldn't answer basic questions.,negative,candidate_feedback
+fb227,I wasn't able to upload my cover letter.,negative,candidate_feedback
+fb228,The interview questions were irrelevant to the role.,negative,candidate_feedback
+fb229,Rude receptionist and an uncomfortable waiting area.,negative,candidate_feedback
+fb230,Nobody could tell me who the hiring manager was.,negative,candidate_feedback
+fb231,I was promised a call back that never came.,negative,candidate_feedback
+fb232,Recruiter note: candidate complained about lack of communication.,negative,recruiter_note
+fb233,Recruiter note: candidate upset that the interview was cancelled last minute.,negative,recruiter_note
+fb234,Recruiter note: candidate unhappy with the length of the process.,negative,recruiter_note
+fb235,Recruiter note: candidate felt the panel was unprepared.,negative,recruiter_note
+fb236,Recruiter note: candidate reported technical problems with the portal.,negative,recruiter_note
+fb237,Recruiter note: candidate frustrated by repeated rescheduling.,negative,recruiter_note
+fb238,Recruiter note: candidate said the salary was misrepresented.,negative,recruiter_note
+fb239,Recruiter note: candidate disappointed with the generic feedback.,negative,recruiter_note
+fb240,Recruiter note: candidate raised a complaint about inappropriate questions.,negative,recruiter_note
+fb241,Recruiter note: candidate withdrew citing poor communication.,negative,recruiter_note
+fb242,Not once did anyone update me.,negative,candidate_feedback
+fb243,I never got a response to my follow up.,negative,candidate_feedback
+fb244,The interview was not well organised.,negative,candidate_feedback
+fb245,Wasn't impressed by the attitude of the interviewers.,negative,candidate_feedback
+fb246,They didn't even read my CV before the interview.,negative,candidate_feedback
+fb247,It wasn't clear what the role actually involved.,negative,candidate_feedback
+fb248,The test platform didn't work on my laptop.,negative,candidate_feedback
+fb249,No one bothered to tell me the position was filled.,negative,candidate_feedback
+fb250,"Never again, a complete waste of my time.",negative,candidate_feedback
+fb251,Hardly any information about the company was provided.,negative,candidate_feedback
+fb252,Unprofessional and slow.,negative,candidate_feedback
+fb253,Long silence followed by an automated rejection.,negative,candidate_feedback
+fb254,The recruiter was condescending.,negative,candidate_feedback
+fb255,Interview felt like an interrogation.,negative,candidate_feedback
+fb256,"Awful scheduling system, it double booked my slot.",negative,candidate_feedback
+fb257,The job advert was misleading.,negative,candidate_feedback
+fb258,Too much paperwork before even getting an interview.,negative,candidate_feedback
+fb259,My questions were ignored.,negative,candidate_feedback
+fb260,I had to chase them for weeks.,negative,candidate_feedback
+fb261,The offer was withdrawn without explanation.,negative,candidate_feedback
+fb262,Bad experience overall.,negative,candidate_feedback
+fb263,The process lacked transparency.,negative,candidate_feedback
+fb264,They were not flexible with interview times at all.,negative,candidate_feedback
+fb265,I felt disrespected by the hiring manager.,negative,candidate_feedback
+fb266,Instructions for the video interview were confusing.,negative,candidate_feedback
+fb267,There was no one to greet me when I arrived.,negative,candidate_feedback
+fb268,The case study was unpaid and took a whole weekend.,negative,candidate_feedback
+fb269,Very cold and impersonal process.,negative,candidate_feedback
+fb270,The status on the portal never changed from pending.,negative,candidate_feedback
+fb271,The recruiter made promises they couldn't keep.,negative,candidate_feedback
+fb272,Got rejected by an automatic email at 3am.,negative,candidate_feedback
+fb273,The interviewers contradicted each other about the role.,negative,candidate_feedback
+fb274,"Not a pleasant process, I felt stressed throughout.",negative,candidate_feedback
+fb275,I didn't appreciate being asked to work for free.,negative,candidate_feedback
+fb276,The feedback was harsh and unconstructive.,negative,candidate_feedback
+fb277,They lost my application documents.,negative,candidate_feedback
+fb278,Hard to find any contact details for questions.,negative,candidate_feedback
+fb279,"Disorganised panel, they didn't know who I was.",negative,candidate_feedback
+fb280,"Frustrating and slow, I gave up waiting.",negative,candidate_feedback
+fb281,The interview room was noisy and uncomfortable.,negative,candidate_feedback
+fb282,The job title was changed after I accepted.,negative,candidate_feedback
+fb283,"Terrible portal, nothing saved properly.",negative,candidate_feedback
+fb284,Felt misled about the hybrid working policy.,negative,candidate_feedback
+fb285,No acknowledgement of my application at all.,negative,candidate_feedback
+fb286,Recruiter was impatient and dismissive.,negative,candidate_feedback
+fb287,They kept asking for the same documents.,negative,candidate_feedback
+fb288,Unclear timeline and no updates.,negative,candidate_feedback
+fb289,Very poor candidate experience.,negative,candidate_feedback
+fb290,I was left waiting in reception for an hour.,negative,candidate_feedback
+fb291,They didn't explain why I was rejected.,negative,candidate_feedback
+fb292,Not worth the effort.,negative,candidate_feedback
+fb293,The process was confusing and stressful.,negative,candidate_feedback
+fb294,They never confirmed my interview time.,negative,candidate_feedback
+fb295,Rejected without even an interview after a long test.,negative,candidate_feedback
+fb296,Communication was rude and abrupt.,negative,candidate_feedback
+fb297,The recruiter disappeared halfway through the process.,negative,candidate_feedback
+fb298,Interviewers were distracted and unprepared.,negative,candidate_feedback
+fb299,The salary discussion was uncomfortable and pushy.,negative,candidate_feedback
+fb300,"Way too slow, I accepted another offer meanwhile.",negative,candidate_feedback
+fb301,Couldn't log in to the portal for days.,negative,candidate_feedback
+fb302,Not satisfied with how my complaint was handled.,negative,candidate_feedback
+fb303,Recruiter note: candidate described the experience as stressful.,negative,recruiter_note
+fb304,Recruiter note: candidate said nobody explained the next steps.,negative,recruiter_note
+fb305,Recruiter note: candidate annoyed by duplicate data entry.,negative,recruiter_note
+fb306,Recruiter note: candidate felt ignored after the assessment.,negative,recruiter_note
+fb307,Recruiter note: negative feedback about the interviewer's tone.,negative,recruiter_note
+fb308,Recruiter note: candidate reported the portal kept logging them out.,negative,recruiter_note
+fb309,Recruiter note: candidate disappointed nobody called back.,negative,recruiter_note
+fb310,Recruiter note: candidate found the questions discriminatory.,negative,recruiter_note
+fb311,Recruiter note: candidate said the job ad did not match the role.,negative,recruiter_note
+fb312,Recruiter note: candidate unhappy with the unpaid task.,negative,recruiter_note
+fb313,"Great, another rejection with zero explanation.",negative,candidate_feedback
+fb314,"Thanks for nothing, still waiting for an answer.",negative,candidate_feedback
+fb315,"Lovely, my interview got cancelled again.",negative,candidate_feedback
+fb316,"Oh good, a fourth round of interviews for an internship.",negative,candidate_feedback
+fb317,"Brilliant, the portal deleted everything I wrote.",negative,candidate_feedback
+fb318,It was fine until they stopped replying completely.,negative,candidate_feedback
+fb319,The people were nice but the process was a mess.,negative,candidate_feedback
+fb320,"Friendly recruiter, but I never heard anything after the interview.",negative,candidate_feedback
+fb321,"Good questions, but the wait for feedback was unbearable.",negative,candidate_feedback
+fb322,"I liked the team, but the offer was much lower than promised.",negative,candidate_feedback
+fb323,"Nice office, terrible organisation.",negative,candidate_feedback
+fb324,"Not good, not professional, not recommended.",negative,candidate_feedback
+fb325,I would not recommend applying here.,negative,candidate_feedback
+fb326,"No clear answer about remote work, very evasive.",negative,candidate_feedback
+fb327,The process felt biased against older candidates.,negative,candidate_feedback
+fb328,They never told me the role was temporary.,negative,candidate_feedback
+fb329,The rejection came before they even read my answers.,negative,candidate_feedback
+fb330,Painful process with endless forms.,negative,candidate_feedback
+fb331,The interviewer interrupted me constantly.,negative,candidate_feedback
+fb332,Nobody could answer basic questions about the team.,negative,candidate_feedback
+fb333,They made me feel unwelcome.,negative,candidate_feedback
+fb334,Disappointed by the lack of respect for my time.,negative,candidate_feedback
+fb335,The test had errors in the questions.,negative,candidate_feedback
+fb336,Terrible phone line quality and nobody called back after it dropped.,negative,candidate_feedback

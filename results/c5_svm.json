@@ -1,0 +1,95 @@
+{
+  "best_hparams": {
+    "lr": 0.01,
+    "lam": 0.01,
+    "epochs": 40
+  },
+  "test": {
+    "accuracy": 0.9035,
+    "precision_0": 0.9942,
+    "recall_0": 0.904,
+    "f1_0": 0.947,
+    "precision_1": 0.3123,
+    "recall_1": 0.8921,
+    "f1_1": 0.4627,
+    "macro_f1": 0.7048
+  },
+  "train_time_s": 0.24,
+  "lr_experiments": {
+    "lr too high (10)": {
+      "final_train_loss": 17.915,
+      "val_macro_f1": 0.5298
+    },
+    "lr chosen (0.01)": {
+      "final_train_loss": 0.2627,
+      "val_macro_f1": 0.6924
+    },
+    "lr too low (1e-5)": {
+      "final_train_loss": 0.5738,
+      "val_macro_f1": 0.4487
+    }
+  },
+  "lambda_experiments": {
+    "0.0": {
+      "w_norm": 1.941,
+      "train_f1": 0.7139,
+      "val_macro_f1": 0.6889
+    },
+    "0.01": {
+      "w_norm": 1.546,
+      "train_f1": 0.7145,
+      "val_macro_f1": 0.6924
+    },
+    "1.0": {
+      "w_norm": 0.346,
+      "train_f1": 0.7042,
+      "val_macro_f1": 0.6877
+    }
+  },
+  "sklearn_linearsvc": {
+    "C": 0.007200460829493088,
+    "test": {
+      "accuracy": 0.9015,
+      "precision_0": 0.9938,
+      "recall_0": 0.9023,
+      "f1_0": 0.9458,
+      "precision_1": 0.3067,
+      "recall_1": 0.8849,
+      "f1_1": 0.4556,
+      "macro_f1": 0.7007
+    },
+    "train_time_s": 0.39,
+    "cosine(w_ours, w_sklearn)": 0.981,
+    "agreement_on_test": 0.9886
+  },
+  "l1_vs_l2": {
+    "l1": {
+      "nonzero_weights": 169,
+      "n_features": 204,
+      "test": {
+        "accuracy": 0.8988,
+        "precision_0": 0.9942,
+        "recall_0": 0.8991,
+        "f1_0": 0.9443,
+        "precision_1": 0.3017,
+        "recall_1": 0.8921,
+        "f1_1": 0.4509,
+        "macro_f1": 0.6976
+      }
+    },
+    "l2": {
+      "nonzero_weights": 204,
+      "n_features": 204,
+      "test": {
+        "accuracy": 0.8975,
+        "precision_0": 0.9938,
+        "recall_0": 0.8981,
+        "f1_0": 0.9435,
+        "precision_1": 0.2978,
+        "recall_1": 0.8849,
+        "f1_1": 0.4457,
+        "macro_f1": 0.6946
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+run,macro_f1,accuracy
+svm_tfidf_neg,0.7813,0.7843
+nn_tfidf_neg,0.6646,0.6667
+svm_w2v_cv_corpus,0.7228,0.7255
+nn_w2v_cv_corpus,0.7602,0.7647
+svm_tfidf_noneg,0.6832,0.6863
+nn_tfidf_noneg,0.604,0.6078

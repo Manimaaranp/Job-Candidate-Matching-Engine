@@ -1,0 +1,19 @@
+C1: loading and preprocessing CVs
+C1: 2481 CVs, vocab 38241, splits {'train': 1736, 'test': 373, 'val': 372}
+C2: TF-IDF baseline
+C2: cbow_d100_w5 trained in 9s
+C2: sg_d100_w5 trained in 35s
+C2: best word2vec = sg_d100_w5 / mean (val MAP 0.5073)
+C3: evaluating skill matcher on labelled pairs
+C3: threshold 0.7, full matcher {'precision': 0.924, 'recall': 0.988, 'f1': 0.955, 'tp': 85, 'fp': 7, 'fn': 1}
+C3: extracting skills from all CVs and JDs
+C4: ranking evaluation
+C4: best alpha {'tfidf': 0.8, 'w2v': 0.9}
+C4: done
+Building pair features for classifiers
+C5: SVM hyper-parameter search on validation
+C5: best {'lr': 0.01, 'lam': 0.01, 'epochs': 40} val F1 0.6924
+C6: neural network
+C6: best {'hidden': 128, 'lr': 0.001}, test 0.7119
+C7: sentiment analysis
+C7: done

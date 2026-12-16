@@ -1,0 +1,31 @@
+Mechanical Design Engineer
+
+About us
+We design and manufacture industrial pumps and fluid-handling systems for the energy and water sectors. Our engineering team takes products from concept to production and supports them in the field.
+
+The role
+As a Mechanical Design Engineer you will own the design of new components and assemblies, working closely with manufacturing, quality and project management.
+
+Responsibilities
+- Create 3D models and detailed 2D drawings in SolidWorks and AutoCAD, applying GD&T and relevant ISO/ASME standards.
+- Perform engineering calculations, tolerance stack-ups and finite element analysis (FEA) using ANSYS to validate strength, fatigue and thermal behaviour.
+- Select materials, bearings, seals and fasteners, and prepare bills of materials (BOM).
+- Lead design reviews, root cause analysis and FMEA for new and existing products.
+- Support prototype build, testing and commissioning; analyse test data in MATLAB or Excel.
+- Work with suppliers and the production team on manufacturability, machining, welding and casting processes, and apply lean manufacturing and Six Sigma principles to reduce cost.
+- Manage engineering change requests and maintain documentation in the PLM system.
+- Ensure designs comply with health and safety regulations and quality management systems (ISO 9001).
+- Coordinate small projects, estimate budgets and schedules, and report progress to stakeholders.
+
+Requirements
+- Bachelor's degree in Mechanical Engineering or a closely related discipline.
+- 3+ years of experience in mechanical design, product development or manufacturing engineering.
+- Strong CAD skills (SolidWorks, AutoCAD or Creo) and experience producing manufacturing drawings.
+- Knowledge of FEA, thermodynamics, fluid mechanics and materials science.
+- Experience with project management and cross-functional teamwork.
+- Familiarity with HVAC, piping or pressure vessel design is an advantage.
+- Professional Engineer (PE) licence or working towards chartership is desirable.
+- Analytical thinker with good written and verbal communication skills.
+
+Benefits
+Competitive salary, annual bonus, pension scheme, flexible hours and support for professional certifications.

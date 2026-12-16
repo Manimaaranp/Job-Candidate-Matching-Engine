@@ -1,0 +1,134 @@
+mention_a,mention_b,label,type
+Python,python3,1,version
+Python,Py,1,abbreviation
+python 3.8,Python,1,version
+Pyhton,python,1,typo
+scikit-learn,sklearn,1,abbreviation
+scikit learn,scikit-learn,1,spacing
+Scikit-Learn,sklearn,1,abbreviation
+SQL,MySQL,1,dialect
+SQL,MS SQL Server,1,dialect
+T-SQL,SQL,1,dialect
+PL/SQL,sql,1,dialect
+PostgreSQL,SQL,1,dialect
+Postgres,PostgreSQL,1,abbreviation
+JavaScript,JS,1,abbreviation
+Java Script,JavaScript,1,spacing
+Javascript,javascipt,1,typo
+Java,Core Java,1,variant
+J2EE,Java,1,variant
+C++,cpp,1,abbreviation
+C#,C sharp,1,variant
+.NET,ASP.NET,1,variant
+dotnet,.net,1,variant
+HTML5,HTML,1,version
+CSS3,css,1,version
+MS Excel,Excel,1,variant
+Microsoft Excel,excel,1,variant
+Excell,Excel,1,typo
+spreadsheets,Excel,1,synonym
+Power BI,PowerBI,1,spacing
+Power-BI,Power BI,1,punctuation
+Salesforce.com,Salesforce,1,variant
+SFDC,Salesforce,1,abbreviation
+Office 365,Microsoft 365,1,rebrand
+O365,Office 365,1,abbreviation
+AutoCAD,Auto CAD,1,spacing
+Autocad 2018,AutoCAD,1,version
+SolidWorks,Solid Works,1,spacing
+Solidwork,SolidWorks,1,typo
+FEA,finite element analysis,1,abbreviation
+GD&T,geometric dimensioning and tolerancing,1,abbreviation
+Lean Six Sigma,Six Sigma,1,variant
+6 Sigma,Six Sigma,1,variant
+ISO9001,ISO 9001,1,spacing
+Windows Server 2019,Windows Server,1,version
+Windows 10,Windows,1,version
+Ubuntu,Linux,1,distribution
+Red Hat,Linux,1,distribution
+Help desk,helpdesk,1,spacing
+Service Desk,Help Desk,1,synonym
+Active Directory,active-directory,1,punctuation
+VMware vSphere,VMware,1,product
+Hyper V,Hyper-V,1,punctuation
+power shell,PowerShell,1,spacing
+ServiceNow,Service Now,1,spacing
+Amazon Web Services,AWS,1,abbreviation
+Talent Acquisition,Recruitment,1,synonym
+Recruiting,Recruitment,1,morphology
+on-boarding,Onboarding,1,punctuation
+Labor Relations,Employee Relations,1,synonym
+Workday,HRIS,1,product
+SHRM-CP,SHRM,1,variant
+Financial Modelling,Financial Modeling,1,spelling
+Forecasts,forecasting,1,morphology
+Budgets,Budgeting,1,morphology
+Accounts Payable,A/P,1,abbreviation
+Bank reconciliations,Reconciliation,1,variant
+US GAAP,GAAP,1,variant
+Quick Books,QuickBooks,1,spacing
+Quickbook,QuickBooks,1,typo
+Registered Nurse,RN,1,abbreviation
+Basic Life Support,BLS,1,abbreviation
+CPR,BLS,1,synonym
+Advanced Cardiac Life Support,ACLS,1,abbreviation
+Electronic Medical Records,EMR,1,abbreviation
+Epic,EMR,1,product
+Phlebotomy,phlebotomist,1,morphology
+Lesson plans,lesson planning,1,morphology
+Smartboard,Smart Board,1,spacing
+Maths,Mathematics,1,variant
+ServSafe,Food Safety,1,certification
+Food Hygiene,Food Safety,1,synonym
+H.A.C.C.P,HACCP,1,punctuation
+Menu development,Menu planning,1,synonym
+Food costing,food cost,1,morphology
+Banquets,Catering,1,synonym
+Pastry,Baking,1,synonym
+Java,JavaScript,0,confusable
+Java,Javanese,0,confusable
+SQL,NoSQL,0,confusable
+MySQL,MongoDB,0,confusable
+C,C++,0,confusable
+C++,C#,0,confusable
+C#,F#,0,confusable
+R,Ruby,0,confusable
+Excel,excellent,0,confusable
+Excel,Excelsior,0,confusable
+Access,Accessibility,0,confusable
+Salesforce,Sales,0,confusable
+Sales,Sales tax,0,confusable
+Nursing,Nursery,0,confusable
+Nurse,Nursery teacher,0,confusable
+Python,Pyramid scheme,0,confusable
+Python,Jython,0,confusable
+Pandas,Panda Express,0,confusable
+SAP,SAS,0,confusable
+SAS,SaaS,0,confusable
+AWS,AWD,0,confusable
+Linux,Lynx,0,confusable
+Windows,Window cleaning,0,confusable
+Lean,Lean cuisine,0,confusable
+Audit,Audio,0,confusable
+Payroll,Payrolled employee benefits enrolment,0,confusable
+Recruitment,Retirement,0,confusable
+Training,Trainee,0,confusable
+Tableau,Table,0,confusable
+PowerPoint,Power Point Tracking,0,confusable
+HVAC,HAVOC,0,confusable
+CNA,CNC,0,confusable
+LPN,VPN,0,confusable
+ICU,ICT,0,confusable
+Teaching,Teaming,0,confusable
+Tutoring,Touring,0,confusable
+Catering,Cratering,0,confusable
+Baking,Banking,0,confusable
+Banking,Booking,0,confusable
+Chef,Chief,0,confusable
+Cooking,Coding,0,confusable
+Marketing,Market risk,0,confusable
+Accounting,Accounting for inventory shrinkage,0,confusable
+Budgeting,Budget hotel,0,confusable
+Git,GIS,0,confusable
+Docker,Dock worker,0,confusable
+Agile,Agility training,0,confusable

@@ -1,0 +1,29 @@
+Financial Analyst (FP&A)
+
+Who we are
+A mid-sized consumer goods company with operations in six countries. Our Finance team partners with the business to plan, measure and improve performance.
+
+Your role
+The Financial Analyst will support the Financial Planning & Analysis team with budgeting, forecasting and management reporting, and will be a key partner to commercial and operations managers.
+
+Key responsibilities
+- Prepare the annual budget and rolling quarterly forecasts, consolidating inputs from business units.
+- Build and maintain financial models in Excel (pivot tables, VLOOKUP/XLOOKUP, macros/VBA) to evaluate pricing, investment and cost-reduction scenarios.
+- Perform monthly variance analysis of actual results against budget and forecast, and explain the drivers to senior management.
+- Produce management reports and KPI dashboards in Power BI or Tableau.
+- Support month-end close together with the accounting team: accruals, reconciliations and review of the general ledger, P&L, balance sheet and cash flow statements.
+- Analyse working capital, revenue, margins and profitability by product and customer.
+- Carry out financial due diligence, NPV/IRR and valuation analysis for capital expenditure proposals.
+- Extract and analyse data from ERP systems (SAP, Oracle) and write simple SQL queries.
+- Ensure compliance with GAAP/IFRS, internal controls and audit requirements.
+
+Your profile
+- Bachelor's degree in Finance, Accounting, Economics or a related field.
+- 2-4 years of experience in financial analysis, FP&A, corporate finance or audit.
+- Advanced Excel and financial modelling skills; experience with Power BI, Tableau or Hyperion is a plus.
+- Good understanding of accounting principles, forecasting and budgeting.
+- Progress towards CFA, CPA, ACCA or CIMA is desirable.
+- Strong analytical and problem-solving skills, attention to detail and the ability to communicate financial information clearly to non-finance stakeholders.
+
+We offer
+Hybrid working, study support for professional qualifications, performance bonus and a collaborative team culture.
